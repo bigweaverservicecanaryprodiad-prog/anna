@@ -1,0 +1,46 @@
+[package]
+name = "anna-benches"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+
+[dev-dependencies]
+criterion = { version = "0.5.0", features = ["async_tokio", "html_reports"] }
+differential-dataflow = { package = "differential-dataflow-master", version = "0.13.0-dev.1" }
+static_assertions = "1.0.0"
+seq-macro = "0.2.0"
+timely = { package = "timely-master", version = "0.13.0-dev.1" }
+
+[[bench]]
+name = "timely_fan_in"
+harness = false
+
+[[bench]]
+name = "timely_fan_out"
+harness = false
+
+[[bench]]
+name = "timely_join"
+harness = false
+
+[[bench]]
+name = "timely_reachability"
+harness = false
+
+[[bench]]
+name = "timely_fork_join"
+harness = false
+
+[[bench]]
+name = "timely_arithmetic"
+harness = false
+
+[[bench]]
+name = "timely_identity"
+harness = false
+
+[[bench]]
+name = "timely_upcase"
+harness = false
